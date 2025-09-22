@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjetas Básicas</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: white;
+            color: black;
+        }
+ 
+        main {
+            max-width: 720px;
+            margin-inline: auto; 
+            padding: 20px;
+        }
+ 
+        .cards {
+            display: grid;
+            grid-template-columns: 1fr; 
+            gap: 1.5rem; 
+        }
+       
+        .card {
+            background-color: white;
+            padding: 2rem; 
+            border: 1px solid white; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 5px black; 
+        }
+ 
+        .card h2 {
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+ 
+    <main>
+        <h1>Tarjetas Básicas</h1>
+        <p>Tres tarjetas</p>
+       
+        <section class="cards">
+            <article class="card">
+                <h2>Tarjeta 1</h2>
+                <p>La primera tarjeta</p>
+            </article>
+           
+            <article class="card">
+                <h2>Tarjeta 2</h2>
+                <p>La segunda tarjeta</p>
+            </article>
+           
+            <article class="card">
+                <h2>Tarjeta 3</h2>
+                <p>La tercera tarjeta</p>
+            </article>
+        </section>
+    </main>
+ 
+</body>
+</html>
